@@ -14,12 +14,12 @@ export const DATA = {
   location: "Islamabad, Pakistan",
   locationLink: "https://www.google.com/maps/place/islamabad",
   description:
-    "I'm a full stack developer working full time as a freelancer. I build web and mobile apps from the ground up, handling both the frontend and the backend.",
+    "Full Stack & AI Engineer from Islamabad. I build web apps from the ground up, frontend and backend, for clients and my own projects.",
   summary:
-    "I'm a full stack developer skilled in React.js, Next.js, Node.js, Express.js, Tailwind CSS, and Bootstrap. I work with both frontend and backend, and I also have experience with AI and machine learning tools like Python, OpenCV, and Scikit-Learn. I've built several real projects, including a resume analyzer app that scores resumes based on job requirements, an image search app that finds similar images using AI, a full stack hotel management system with secure payments and booking logic, and a MERN stack e-commerce platform. I enjoy solving real problems and turning ideas into working products. Outside of coding, I like reading about new tech trends, AI, and books that help me grow as a developer.",
+    "I build full stack web apps, mostly on Next.js and Node.js with Express and PostgreSQL behind them. I also make small AI tools in Python. I'm after remote full stack or AI engineering work, and since I'm on UTC+5, I can overlap with Europe and US East mornings.",
   avatarUrl: "/mKaif5.png",
   skills: {
-    languages: ["JavaScript", "TypeScript", "Python", "Java", "C++"],
+    languages: ["JavaScript", "TypeScript", "Python", "SQL"],
     frontend: [
       "HTML",
       "CSS",
@@ -29,20 +29,33 @@ export const DATA = {
       "Zustand",
       "Axios",
       "Tailwind CSS",
+      "Shadcn UI",
       "Bootstrap",
     ],
     backend: [
-      "Django",
       "Node.js",
       "Express.js",
+      "Django",
       "Prisma",
+      "Sequelize",
       "Mongoose",
       "Socket.IO",
       "REST APIs",
       "JSON Web Token (JWT)",
     ],
-    databases: ["PostgreSQL", "MongoDB", "MySQL", "SQLite", "Oracle Database"],
-    tools: ["VS Code", "Git", "GitHub", "Postman", "Figma", "Supabase"],
+    databases: ["PostgreSQL", "Supabase", "MongoDB", "MySQL", "SQLite"],
+    tools: [
+      "VS Code",
+      "Git",
+      "GitHub",
+      "Vercel",
+      "Postman",
+      "Figma",
+      "Resend",
+      "SafePay",
+      "Cloudinary",
+      "OpenCV",
+    ],
   },
   navbar: [
     { href: "/", icon: HomeIcon, label: "Home" },
@@ -103,28 +116,52 @@ export const DATA = {
   },
   work: [
     {
+      company: "Freelance",
+      href: "https://mkaif.vercel.app/",
+      badges: [],
+      location: "Remote",
+      title: "Freelance Software Engineer",
+      logoUrl: "",
+      start: "Feb 2025",
+      end: "Present",
+      description:
+        "I build full stack websites for clients. For EAZ LLC Formation, a company that sets up US LLCs, I built the whole platform with Next.js, Express, Prisma, Supabase and Resend: customers pick a state, see its filing fee, order, and track everything from their own dashboard. I also built a booking website for another client with Next.js, Node.js, Tailwind CSS and Supabase, so they can manage bookings online.",
+    },
+    {
+      company: "Eco-Savvy Services (Private) Ltd",
+      href: "",
+      badges: [],
+      location: "Islamabad, Pakistan",
+      title: "Full Stack Engineer",
+      logoUrl: "/eco-savvy-logo.jpg",
+      start: "Sep 2025",
+      end: "Jul 2026",
+      description:
+        "Final year project built under a company collaboration agreement. With one teammate, I built the Rockingham Hotel Management System, a 14-module app for a guesthouse in Nathia Gali that was running bookings through phone calls, WhatsApp and Google Sheets. It has SafePay card payments with verified webhooks, Easypaisa and JazzCash proof upload with admin approval, JWT login, and role-based dashboards for guests, admins and the owner. The finished system was handed over to the client.",
+    },
+    {
       company: "Pakistan Institute of Engineering and Applied Sciences (PIEAS)",
       href: "https://www.pieas.edu.pk/",
       badges: [],
       location: "Islamabad, Pakistan",
-      title: "AI Intern",
+      title: "Artificial Intelligence Intern",
       logoUrl: "/pieas-logo-isl.jpg",
-      start: "July 2025",
+      start: "Jul 2025",
       end: "Sep 2025",
       description:
-        "I completed my internship at the Pakistan Institute of Engineering and Applied Sciences (PIEAS), Islamabad, from July 1 to September 22, 2025. I worked on AI-focused projects involving image processing, pattern matching, image search, and a resume-to-job matching algorithm. This experience strengthened my problem-solving skills, gave me hands-on exposure to real AI systems, and deepened my interest in AI, machine learning, and software development.",
+        "I worked on image processing, pattern matching and image search in Python and OpenCV, and wrote a resume matching algorithm that checks how well a resume fits a job description. The Resume Analyzer and Image Search apps below came out of this internship.",
     },
     {
-      company: "DevelopersHub Corporation©",
+      company: "DevelopersHub Corporation",
       badges: [],
       href: "https://developershubcorp.com/",
       location: "Remote",
-      title: "Full Stack Developer Intern",
+      title: "Full Stack Development Intern",
       logoUrl: "/developershub_corporation_logo.jpg",
       start: "Nov 2024",
       end: "Jan 2025",
       description:
-        "During the 6-week remote internship I designed a fully featured E-Store web app using the MERN stack, which included front-end and back-end development, REST APIs, and MongoDB integration. This gave me first-hand experience of full-stack development in the real world.",
+        "In this 6-week remote internship I built a MERN stack e-store with login, cart, checkout and orders. I wrote the REST API in Express on MongoDB and handled product images with Multer and Cloudinary.",
     },
   ],
   education: [
@@ -150,7 +187,7 @@ export const DATA = {
     {
       title: "THE EAZ LLC",
       dates: "Sep 02, 2026",
-      href: "",
+      href: "https://theeaz.com",
       active: true,
       description:
         "THE EAZ LLC Formation is a full-stack US LLC formation platform built with Next.js, TypeScript and Node.js/Express (PostgreSQL). The application handles the full journey from a multi-step onboarding wizard through payment verification to fulfilment, with three role-based dashboards for customers, supervisors and admins. Secure Supabase authentication, a concurrency-safe request claiming queue, automated compliance reminders, and a data-driven service catalog allow for a flexible, scalable architecture.",
@@ -165,25 +202,47 @@ export const DATA = {
         "Supabase Storage",
         "Supabase Auth",
         "Prisma",
+        "Resend",
       ],
       links: [],
       image: "/THE EAZ LLC.png",
       video: "",
     },
     {
-      title: "Resume Analyzer App",
-      dates: "Aug 10, 2025",
-      href: "",
+      title: "Rockingham Hotel Management System",
+      dates: "Jul 2026",
+      href: "https://github.com/mKaif1193/HMS",
       active: true,
       description:
-        "I built a full-stack Resume Analyzer using React.js, Django and SQLite. The app analyzes resumes, scores them and provides insights based on recruiter inputs. This was my first Django project, created to explore how backend logic and frontend interaction work together in a practical, real-world app.",
-      technologies: ["React.js", "Tailwind CSS", "SQLite", "Django", "OpenCV"],
+        "A 14-module hotel management system for a guesthouse in Nathia Gali, built with one teammate as my final year project with Eco-Savvy. Guests can book a room or the whole house for 2 to 7 days. Card payments go through SafePay with verified webhooks, and a booking and its payment save together or not at all. Easypaisa and JazzCash work through payment proof upload with admin approval. JWT login and separate dashboards for guests, admins and the owner.",
+      technologies: [
+        "Next.js",
+        "Tailwind CSS",
+        "Express.js",
+        "Sequelize",
+        "PostgreSQL",
+        "SafePay",
+        "JWT",
+      ],
       links: [
         {
-          type: "Website",
-          href: "",
-          icon: <Icons.globe className="size-3" />,
+          type: "Github",
+          href: "https://github.com/mKaif1193/HMS",
+          icon: <Icons.github className="size-3" />,
         },
+      ],
+      image: "",
+      video: "",
+    },
+    {
+      title: "Resume Analyzer App",
+      dates: "Aug 10, 2025",
+      href: "https://github.com/mKaif1193/Resume-Analyzer-App-PIEAS",
+      active: true,
+      description:
+        "Built during my PIEAS internship with React.js, Django and SQLite. You upload resumes and type what the role needs, and the app scores each one and explains why. It was my first Django project, and it taught me how backend logic and the frontend fit together in a real app.",
+      technologies: ["React.js", "Tailwind CSS", "SQLite", "Django", "OpenCV"],
+      links: [
         {
           type: "Github",
           href: "https://github.com/mKaif1193/Resume-Analyzer-App-PIEAS",
@@ -196,10 +255,10 @@ export const DATA = {
     {
       title: "Image Search App",
       dates: "Sep 18, 2025",
-      href: "",
+      href: "https://github.com/mKaif1193/Image-Search-App-PIEAS",
       active: true,
       description:
-        "I built a full-stack app that lets you search images in two ways: by writing a caption and by uploading an image. The app then shows the closest matches. I used React.js for the frontend, Django for the backend and SQLite for the database. This project helped me learn more about handling file uploads, building search features, train model and connecting the frontend with the backend. It's a small but useful project that I've built with Django, OpenCV etc.",
+        "Built during my PIEAS internship. You can search images two ways: type a caption or upload a picture, and the app shows the closest matches. React.js on the frontend, Django and SQLite on the backend, OpenCV for image processing. It taught me file uploads, search features, and connecting the frontend with the backend.",
       technologies: [
         "React.js",
         "Tailwind CSS",
@@ -209,11 +268,6 @@ export const DATA = {
         "PyTorch",
       ],
       links: [
-        {
-          type: "Website",
-          href: "",
-          icon: <Icons.globe className="size-3" />,
-        },
         {
           type: "Github",
           href: "https://github.com/mKaif1193/Image-Search-App-PIEAS",
@@ -225,11 +279,11 @@ export const DATA = {
     },
     {
       title: "E-Store - A Powerful and Scalable Ecommerce Platform",
-      dates: "Sep 27, 2024",
+      dates: "Jan 2025",
       href: "https://estore-mkaif.vercel.app/",
       active: true,
       description:
-        "E-Store is a full-stack ecommerce platform built with React.js (MERN-Stack). The application has a fully functional interface ensuring maximum satisfaction through product browsing, cart management and Stripe for payment processing. The application has secure user authentication, product management, admin panel, and modern ecommerce practices allow for a more flexible architecture.",
+        "A full-stack MERN ecommerce store built during my DevelopersHub internship. Users can browse products, manage a cart, check out with Stripe, and track orders. It has secure login, product management and an admin panel, with product images stored on Cloudinary.",
       technologies: [
         "React.js",
         "Tailwind CSS",
