@@ -9,14 +9,7 @@ import { FadeIn } from "@/components/site/FadeIn";
 
 type Project = (typeof DATA.projects)[number];
 
-// Pixel sizes of the screenshots in /public, so next/image can reserve space.
-const imageSizes: Record<string, { width: number; height: number }> = {
-  "/THE EAZ LLC.png": { width: 1831, height: 730 },
-  "/Resume Anlyzer Project (1).png": { width: 1299, height: 817 },
-  "/Image Searcher Project.png": { width: 973, height: 811 },
-  "/estore.png": { width: 1861, height: 811 },
-};
-
+/** Project screenshot. Renders nothing when the project has no image yet. */
 function ProjectImage({
   project,
   className,
@@ -26,30 +19,23 @@ function ProjectImage({
   className: string;
   sizes: string;
 }) {
-  const size = imageSizes[project.image];
-  if (!project.image || !size) {
-    return (
-      <div
-        className={cn(
-          "flex items-center justify-center rounded-[14px] border-2 border-dashed border-paper-border-strong bg-paper-surface p-6 text-center font-mono text-sm text-paper-text-muted",
-          className
-        )}
-      >
-        {project.imagePlaceholder || "[ADD SCREENSHOT]"}
-      </div>
-    );
+  if (!project.image || !project.imageWidth || !project.imageHeight) {
+    return null;
   }
   return (
     <Image
       src={project.image}
       alt={`Screenshot of ${project.title}`}
-      width={size.width}
-      height={size.height}
+      width={project.imageWidth}
+      height={project.imageHeight}
       sizes={sizes}
       className={cn("w-full object-cover object-top", className)}
     />
   );
 }
+
+const hasImage = (project: Project) =>
+  Boolean(project.image && project.imageWidth && project.imageHeight);
 
 function TextLink({ href, children }: { href: string; children: string }) {
   return (
@@ -74,15 +60,17 @@ function FeaturedProject({
   imageFirst: boolean;
   isFirst: boolean;
 }) {
+  const withImage = hasImage(project);
   return (
     <article
       className={cn(
-        "grid items-center gap-8 border-b border-paper-border py-12 md:grid-cols-2 md:gap-12",
+        "grid items-center gap-8 border-b border-paper-border py-12 md:gap-12",
+        withImage && "md:grid-cols-2",
         isFirst && "pt-0"
       )}
     >
-      <div className={cn("min-w-0", !imageFirst && "md:order-last")}>
-        {project.image ? (
+      {withImage ? (
+        <div className={cn("min-w-0", !imageFirst && "md:order-last")}>
           <div className="overflow-hidden rounded-[14px] border border-paper-border bg-paper-surface">
             <ProjectImage
               project={project}
@@ -90,16 +78,10 @@ function FeaturedProject({
               className="h-[220px] sm:h-[320px]"
             />
           </div>
-        ) : (
-          <ProjectImage
-            project={project}
-            sizes="(min-width: 768px) 528px, 100vw"
-            className="h-[220px] sm:h-[320px]"
-          />
-        )}
-      </div>
+        </div>
+      ) : null}
 
-      <div>
+      <div className={cn(!withImage && "max-w-[720px]")}>
         <p className="font-mono text-xs font-medium uppercase tracking-[0.08em] text-paper-accent">
           {project.eyebrow}
         </p>
@@ -145,13 +127,15 @@ function ProjectCard({ project }: { project: Project }) {
       rel="noopener noreferrer"
       className="group flex w-full min-w-0 flex-col overflow-hidden rounded-[14px] border border-paper-border bg-paper-surface transition-colors hover:border-paper-border-strong focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-paper-accent"
     >
-      <div className="border-b border-paper-border">
-        <ProjectImage
-          project={project}
-          sizes="(min-width: 1024px) 352px, (min-width: 640px) 50vw, 100vw"
-          className="h-[180px]"
-        />
-      </div>
+      {hasImage(project) ? (
+        <div className="border-b border-paper-border">
+          <ProjectImage
+            project={project}
+            sizes="(min-width: 1024px) 352px, (min-width: 640px) 50vw, 100vw"
+            className="h-[180px]"
+          />
+        </div>
+      ) : null}
       <div className="p-5">
         <p className="font-mono text-xs font-medium uppercase tracking-[0.08em] text-paper-accent">
           {project.eyebrow}
