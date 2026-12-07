@@ -85,7 +85,7 @@ export const DATA = {
     heroShot: {
       image: "/eaz-hero.png",
       imageWidth: 1440,
-      imageHeight: 900,
+      imageHeight: 640,
       domain: "theeaz.com",
       caption: "Live client platform · built end to end",
     },
