@@ -89,11 +89,11 @@ export const DATA = {
       domain: "theeaz.com",
       caption: "Live client platform · built end to end",
     },
+    // Client names for the "Built for" strip. Add a new client to the end.
     builtFor: [
-      { name: "EAZ LLC Formation", placeholder: false },
-      { name: "Rockingham Guest House", placeholder: false },
-      { name: "Eco-Savvy Services", placeholder: false },
-      { name: "[NEXT CLIENT]", placeholder: true },
+      "EAZ LLC Formation",
+      "Rockingham Guest House",
+      "Eco-Savvy Services",
     ],
     services: [
       {
