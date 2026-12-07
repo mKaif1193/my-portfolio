@@ -1,10 +1,4 @@
-import { Icons } from "@/components/Icons";
 import {
-  HomeIcon,
-  GraduationCapIcon,
-  FolderClosedIcon,
-  PhoneIcon,
-  BriefcaseIcon,
   CalendarDays,
   LayoutDashboard,
   Sparkles,
@@ -208,14 +202,6 @@ export const DATA = {
       "OpenCV",
     ],
   },
-  navbar: [
-    { href: "/", icon: HomeIcon, label: "Home" },
-    { href: "#education", icon: GraduationCapIcon, label: "Education" },
-    { href: "#work", icon: BriefcaseIcon, label: "Work" },
-    // { href: "#testimonials", icon: MessageCircleIcon, label: "Testimonials" },
-    { href: "#projects", icon: FolderClosedIcon, label: "Projects" },
-    { href: "#contact", icon: PhoneIcon, label: "Contact" },
-  ],
   contact: {
     email: "muhammadkaif1193@gmail.com",
     tel: "+923255422544",
@@ -225,45 +211,31 @@ export const DATA = {
       GitHub: {
         name: "GitHub",
         url: "https://github.com/mKaif1193",
-        icon: Icons.github,
-        navbar: true,
       },
       LinkedIn: {
         name: "LinkedIn",
         url: "https://www.linkedin.com/in/mkaif56",
-        icon: Icons.linkedin,
-        navbar: true,
       },
       X: {
         name: "X",
         url: "https://x.com/mkaif56",
-        icon: Icons.x,
-        navbar: true,
       },
       Instagram: {
         name: "Instagram",
         url: "https://www.instagram.com/mkaif056",
-        icon: Icons.instagram,
-        navbar: true,
       },
       Facebook: {
         name: "Facebook",
         // url: "https://web.facebook.com/profile.php?id=61562057890982", // My Facebook Page URL
         url: "https://www.facebook.com/mKaif056", // My Facebook Profile URL
-        icon: Icons.facebook,
-        navbar: true,
       },
       WhatsApp: {
         name: "WhatsApp",
         url: "https://wa.me/923255422544",
-        icon: Icons.whatsapp,
-        navbar: true,
       },
       Email: {
         name: "Send Email",
         url: "mailto:muhammadkaif1193@gmail.com",
-        icon: Icons.email,
-        navbar: false,
       },
     },
   },
@@ -390,7 +362,6 @@ export const DATA = {
         "Prisma",
         "Resend",
       ],
-      links: [],
       image: "/THE EAZ LLC.png",
       video: "",
     },
@@ -424,13 +395,6 @@ export const DATA = {
         "SafePay",
         "JWT",
       ],
-      links: [
-        {
-          type: "Github",
-          href: "https://github.com/mKaif1193/HMS",
-          icon: <Icons.github className="size-3" />,
-        },
-      ],
       image: "",
       video: "",
     },
@@ -450,13 +414,6 @@ export const DATA = {
       description:
         "Built during my PIEAS internship with React.js, Django and SQLite. You upload resumes and type what the role needs, and the app scores each one and explains why. It was my first Django project, and it taught me how backend logic and the frontend fit together in a real app.",
       technologies: ["React.js", "Tailwind CSS", "SQLite", "Django", "OpenCV"],
-      links: [
-        {
-          type: "Github",
-          href: "https://github.com/mKaif1193/Resume-Analyzer-App-PIEAS",
-          icon: <Icons.github className="size-3" />,
-        },
-      ],
       image: "/Resume Anlyzer Project (1).png",
       video: "",
     },
@@ -482,13 +439,6 @@ export const DATA = {
         "Django",
         "OpenCV",
         "PyTorch",
-      ],
-      links: [
-        {
-          type: "Github",
-          href: "https://github.com/mKaif1193/Image-Search-App-PIEAS",
-          icon: <Icons.github className="size-3" />,
-        },
       ],
       image: "/Image Searcher Project.png",
       video: "",
@@ -517,89 +467,8 @@ export const DATA = {
         "Express.js",
         "MongoDB",
       ],
-      links: [
-        {
-          type: "Website",
-          href: "https://estore-mkaif.vercel.app/",
-          icon: <Icons.globe className="size-3" />,
-        },
-        {
-          type: "Github",
-          href: "https://github.com/mKaif1193/ecommerce-app",
-          icon: <Icons.github className="size-3" />,
-        },
-      ],
       image: "/estore.png",
       video: "",
-    },
-  ],
-  testimonials: [
-    {
-      quote:
-        "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-      name: "Michael Johnson",
-      title: "Director of AlphaStream Technologies",
-      img: "/profile.svg",
-    },
-    {
-      quote:
-        "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-      name: "Michael Johnson",
-      title: "Director of AlphaStream Technologies",
-      img: "/profile.svg",
-    },
-    {
-      quote:
-        "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-      name: "Michael Johnson",
-      title: "Director of AlphaStream Technologies",
-      img: "/profile.svg",
-    },
-    {
-      quote:
-        "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-      name: "Michael Johnson",
-      title: "Director of AlphaStream Technologies",
-      img: "/profile.svg",
-    },
-    {
-      quote:
-        "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-      name: "Michael Johnson",
-      title: "Director of AlphaStream Technologies",
-      img: "/profile.svg",
-    },
-  ],
-  companies: [
-    {
-      id: 1,
-      name: "cloudinary",
-      img: "/cloud.svg",
-      nameImg: "/cloudName.svg",
-    },
-    {
-      id: 2,
-      name: "appwrite",
-      img: "/app.svg",
-      nameImg: "/appName.svg",
-    },
-    {
-      id: 3,
-      name: "HOSTINGER",
-      img: "/host.svg",
-      nameImg: "/hostName.svg",
-    },
-    {
-      id: 4,
-      name: "stream",
-      img: "/s.svg",
-      nameImg: "/streamName.svg",
-    },
-    {
-      id: 5,
-      name: "docker.",
-      img: "/dock.svg",
-      nameImg: "/dockerName.svg",
     },
   ],
 } as const;
