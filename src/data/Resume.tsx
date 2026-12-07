@@ -5,6 +5,9 @@ import {
   FolderClosedIcon,
   PhoneIcon,
   BriefcaseIcon,
+  CalendarDays,
+  LayoutDashboard,
+  Sparkles,
 } from "lucide-react";
 
 export const DATA = {
@@ -18,6 +21,144 @@ export const DATA = {
   summary:
     "I build full stack web apps, mostly on Next.js and Node.js with Express and PostgreSQL behind them. I also make small AI tools in Python. I'm after remote full stack or AI engineering work, and since I'm on UTC+5, I can overlap with Europe and US East mornings.",
   avatarUrl: "/mKaif5.png",
+  role: "Full Stack and AI Engineer",
+  resumeUrl:
+    "https://drive.google.com/file/d/1Myu-XVCfjY909vk3o69Wiz2IwGow_ouf/view?usp=sharing",
+
+  // Page A: hiring page (/)
+  home: {
+    nav: [
+      { href: "#work", label: "Work" },
+      { href: "#experience", label: "Experience" },
+      { href: "#stack", label: "Stack" },
+      { href: "#contact", label: "Contact" },
+    ],
+    badge: "Open to remote full stack and AI roles",
+    headline: "I build full stack products that real businesses run on.",
+    intro:
+      "Full stack engineer working in Next.js, Node.js and PostgreSQL, with Python for AI tools. My client work includes a live US LLC formation platform and a hotel system handed over to a guesthouse in Nathia Gali.",
+    facts: [
+      { label: "Based in", value: "Islamabad, PK" },
+      { label: "Time zone", value: "UTC+5" },
+      { label: "Hours", value: "Can work US hours" },
+      { label: "Degree", value: "BS Computer Science" },
+    ],
+    stats: [
+      { value: "2", label: "paid client platforms shipped" },
+      { value: "14 modules", label: "hotel system handed to its owner" },
+      { value: "3 roles", label: "dashboards on the EAZ platform" },
+      { value: "AI intern", label: "image search and resume scoring at PIEAS" },
+    ],
+    stack: [
+      {
+        title: "Frontend",
+        tools: "React, Next.js, TypeScript, Tailwind, shadcn/ui, Zustand",
+      },
+      {
+        title: "Backend",
+        tools: "Node.js, Express, Prisma, Sequelize, REST, JWT, Socket.IO",
+      },
+      { title: "Data", tools: "PostgreSQL, Supabase, MongoDB, MySQL" },
+      { title: "AI and Python", tools: "Python, Django, OpenCV, PyTorch" },
+    ],
+    contact: {
+      heading: "Hiring a remote engineer?",
+      line: "I reply within a day. I can join calls in your morning if you are in Europe or US East.",
+    },
+  },
+
+  // Page B: founder page (/work-with-me)
+  founders: {
+    nav: [
+      { href: "#services", label: "What I build" },
+      { href: "#case", label: "Case study" },
+      { href: "#process", label: "Process" },
+      { href: "#pricing", label: "Pricing" },
+    ],
+    eyebrow: "Full stack product engineer · Remote",
+    headline: ["You bring the business.", "I build the product."],
+    intro:
+      "I design and ship web apps for founders: customer portals, booking and payment systems, and internal tools with AI built in. One engineer, from first call to launch.",
+    trustLine: "Based in Islamabad, UTC+5. Works your morning hours.",
+    heroShot: {
+      image: "/THE EAZ LLC.png",
+      domain: "theeaz.com",
+      caption: "Live client platform · built end to end",
+    },
+    builtFor: [
+      { name: "EAZ LLC Formation", placeholder: false },
+      { name: "Rockingham Guest House", placeholder: false },
+      { name: "Eco-Savvy Services", placeholder: false },
+      { name: "[NEXT CLIENT]", placeholder: true },
+    ],
+    services: [
+      {
+        icon: LayoutDashboard,
+        title: "Customer platforms",
+        text: "Sign up, onboarding, dashboards and role-based admin. Your customers self-serve instead of messaging you.",
+      },
+      {
+        icon: CalendarDays,
+        title: "Booking and payments",
+        text: "Bookings, card payments with verified webhooks, and local wallets like Easypaisa and JazzCash.",
+      },
+      {
+        icon: Sparkles,
+        title: "Internal tools and AI",
+        text: "Replace spreadsheets and WhatsApp threads. Add AI where it saves time, like document scoring or image search.",
+      },
+    ],
+    process: [
+      {
+        step: "Call",
+        title: "20 min scoping call",
+        text: "We agree what to build first and what can wait.",
+      },
+      {
+        step: "Plan",
+        title: "Written plan and price",
+        text: "Screens, features and a fixed quote within 48 hours.",
+      },
+      {
+        step: "Build",
+        title: "Weekly demos",
+        text: "A live preview link from week one. You see progress, not promises.",
+      },
+      {
+        step: "Launch",
+        title: "Launch and handover",
+        text: "Deployed, documented, and yours. Support after launch.",
+      },
+    ],
+    cta: {
+      heading: "Have an idea or a messy process?",
+      line: "Tell me what you want to build. You get a plan and a price, free.",
+    },
+  },
+
+  // Prices stay empty until Kaif sets them. Empty shows "Ask for a quote".
+  pricing: { fixed: "", monthly: "", hourly: "" },
+  pricingPlans: [
+    { key: "fixed", title: "Fixed scope build", highlighted: false },
+    { key: "monthly", title: "Monthly product engineer", highlighted: true },
+    { key: "hourly", title: "Join your team", highlighted: false },
+  ],
+
+  caseStudy: {
+    client: "Rockingham Guest House",
+    title:
+      "A guesthouse moved from WhatsApp and Google Sheets to its own booking system",
+    problem:
+      "Rockingham Guest House in Nathia Gali ran its bookings through phone calls, WhatsApp and Google Sheets.",
+    built:
+      "With one teammate, I built a 14-module system. Guests book a room or the whole house for 2 to 7 days and pay by card through SafePay, or by Easypaisa and JazzCash with proof upload and admin approval. Guests, admins and the owner each get their own dashboard.",
+    result:
+      "The finished system was handed over to the owner, with bookings, payments and approvals in one place instead of chats and sheets. [ADD ONE NUMBER: bookings per month or hours saved]",
+    // Keep showQuote false until a real quote from the owner exists.
+    showQuote: false,
+    quote: "[CLIENT QUOTE]",
+    quoteAuthor: "[Owner name], Rockingham Guest House",
+  },
   skills: {
     languages: ["JavaScript", "TypeScript", "Python", "SQL"],
     frontend: [
@@ -68,6 +209,8 @@ export const DATA = {
   contact: {
     email: "muhammadkaif1193@gmail.com",
     tel: "+923255422544",
+    // Calendly link for the founder page. Empty means buttons point to #book.
+    calendly: "",
     social: {
       GitHub: {
         name: "GitHub",
@@ -121,6 +264,11 @@ export const DATA = {
       badges: [],
       location: "Remote",
       title: "Freelance Software Engineer",
+      role: "Software Engineer",
+      companyShort: "Freelance",
+      period: "Feb 2025 to now",
+      summary:
+        "Built the EAZ LLC Formation platform end to end, plus a booking website for another client.",
       logoUrl: "",
       start: "Feb 2025",
       end: "Present",
@@ -134,6 +282,11 @@ export const DATA = {
       location: "Islamabad, Pakistan",
       title: "Full Stack Engineer",
       logoUrl: "/eco-savvy-logo.jpg",
+      role: "Full Stack Engineer",
+      companyShort: "Eco-Savvy Services",
+      period: "Sep 2025 to Jul 2026",
+      summary:
+        "Built a 14-module hotel management system with one teammate and handed it over to a guesthouse in Nathia Gali.",
       start: "Sep 2025",
       end: "Jul 2026",
       description:
@@ -145,6 +298,11 @@ export const DATA = {
       badges: [],
       location: "Islamabad, Pakistan",
       title: "Artificial Intelligence Engineer",
+      role: "AI Engineer Intern",
+      companyShort: "PIEAS",
+      period: "Jul to Sep 2025",
+      summary:
+        "Worked on image search and pattern matching in Python and OpenCV, and wrote a resume matching algorithm.",
       logoUrl: "/pieas-logo-isl.jpg",
       start: "Jul 2025",
       end: "Sep 2025",
@@ -158,6 +316,11 @@ export const DATA = {
       location: "Remote",
       title: "Full Stack Developer",
       logoUrl: "/developershub_corporation_logo.jpg",
+      role: "Full Stack Developer Intern",
+      companyShort: "DevelopersHub",
+      period: "Nov 2024 to Jan 2025",
+      summary:
+        "Built a MERN e-store with login, cart, checkout and orders in a 6-week remote internship.",
       start: "Nov 2024",
       end: "Jan 2025",
       description:
@@ -185,7 +348,20 @@ export const DATA = {
   ],
   projects: [
     {
-      title: "THE EAZ LLC",
+      title: "THE EAZ LLC Formation",
+      featured: true,
+      eyebrow: "Client project · Live · 2026",
+      summary:
+        "A US LLC formation platform. Customers pick a state, see its filing fee, order, and track everything from their own dashboard.",
+      problem: "",
+      bullets: [
+        "Multi-step onboarding wizard, through payment verification, to fulfilment",
+        "Three role-based dashboards for customers, supervisors and admins",
+        "A concurrency-safe request queue and automated compliance reminders",
+      ],
+      liveUrl: "https://theeaz.com",
+      codeUrl: "",
+      imagePlaceholder: "",
       dates: "Sep 02, 2026",
       href: "https://theeaz.com",
       active: true,
@@ -210,6 +386,20 @@ export const DATA = {
     },
     {
       title: "Rockingham Hotel Management System",
+      featured: true,
+      eyebrow: "Client handover · Eco-Savvy · 2026",
+      summary:
+        "A 14-module hotel management system for a guesthouse in Nathia Gali, built with one teammate and handed over to the owner.",
+      problem:
+        "The guesthouse ran its bookings through phone calls, WhatsApp and Google Sheets.",
+      bullets: [
+        "SafePay card payments with verified webhooks",
+        "A booking and its payment save together or not at all",
+        "Easypaisa and JazzCash payment proof upload with admin approval",
+      ],
+      liveUrl: "",
+      codeUrl: "https://github.com/mKaif1193/HMS",
+      imagePlaceholder: "[ADD SCREENSHOT: owner dashboard or booking flow]",
       dates: "Jul 2026",
       href: "https://github.com/mKaif1193/HMS",
       active: true,
@@ -235,7 +425,15 @@ export const DATA = {
       video: "",
     },
     {
-      title: "Resume Analyzer App",
+      title: "Resume Analyzer",
+      featured: false,
+      eyebrow: "AI · PIEAS internship · 2025",
+      summary: "Scores each resume against a job description and explains why.",
+      problem: "",
+      bullets: [],
+      liveUrl: "",
+      codeUrl: "https://github.com/mKaif1193/Resume-Analyzer-App-PIEAS",
+      imagePlaceholder: "",
       dates: "Aug 10, 2025",
       href: "https://github.com/mKaif1193/Resume-Analyzer-App-PIEAS",
       active: true,
@@ -253,7 +451,15 @@ export const DATA = {
       video: "",
     },
     {
-      title: "Image Search App",
+      title: "Image Search",
+      featured: false,
+      eyebrow: "AI · PIEAS internship · 2025",
+      summary: "Search images by typing a caption or uploading a picture.",
+      problem: "",
+      bullets: [],
+      liveUrl: "",
+      codeUrl: "https://github.com/mKaif1193/Image-Search-App-PIEAS",
+      imagePlaceholder: "",
       dates: "Sep 18, 2025",
       href: "https://github.com/mKaif1193/Image-Search-App-PIEAS",
       active: true,
@@ -278,7 +484,15 @@ export const DATA = {
       video: "",
     },
     {
-      title: "E-Store - A Powerful and Scalable Ecommerce Platform",
+      title: "E-Store",
+      featured: false,
+      eyebrow: "MERN · DevelopersHub · 2025",
+      summary: "A store with cart, Stripe checkout, order tracking and an admin panel.",
+      problem: "",
+      bullets: [],
+      liveUrl: "https://estore-mkaif.vercel.app/",
+      codeUrl: "https://github.com/mKaif1193/ecommerce-app",
+      imagePlaceholder: "",
       dates: "Jan 2025",
       href: "https://estore-mkaif.vercel.app/",
       active: true,
@@ -307,381 +521,6 @@ export const DATA = {
       ],
       image: "/estore.png",
       video: "",
-    },
-  ],
-  hackathons: [
-    {
-      title: "Hack Western 5",
-      dates: "November 23rd - 25th, 2018",
-      location: "London, Ontario",
-      description:
-        "Developed a mobile application which delivered bedtime stories to children using augmented reality.",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/hack-western.png",
-      mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2019/mlh-trust-badge-2019-white.svg",
-      links: [],
-    },
-    {
-      title: "Hack The North",
-      dates: "September 14th - 16th, 2018",
-      location: "Waterloo, Ontario",
-      description:
-        "Developed a mobile application which delivers university campus wide events in real time to all students.",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/hack-the-north.png",
-      mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2019/mlh-trust-badge-2019-white.svg",
-      links: [],
-    },
-    {
-      title: "FirstNet Public Safety Hackathon",
-      dates: "March 23rd - 24th, 2018",
-      location: "San Francisco, California",
-      description:
-        "Developed a mobile application which communcicates a victims medical data from inside an ambulance to doctors at hospital.",
-      icon: "public",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/firstnet.png",
-      links: [],
-    },
-    {
-      title: "DeveloperWeek Hackathon",
-      dates: "February 3rd - 4th, 2018",
-      location: "San Francisco, California",
-      description:
-        "Developed a web application which aggregates social media data regarding cryptocurrencies and predicts future prices.",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/developer-week.jpg",
-      links: [
-        {
-          title: "Github",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/cryptotrends/cryptotrends",
-        },
-      ],
-    },
-    {
-      title: "HackDavis",
-      dates: "January 20th - 21st, 2018",
-      location: "Davis, California",
-      description:
-        "Developed a mobile application which allocates a daily carbon emission allowance to users to move towards a sustainable environment.",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/hack-davis.png",
-      win: "Best Data Hack",
-      mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2018/white.svg",
-      links: [
-        {
-          title: "Devpost",
-          icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://devpost.com/software/my6footprint",
-        },
-        {
-          title: "ML",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/Wallet6/my6footprint-machine-learning",
-        },
-        {
-          title: "iOS",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/Wallet6/CarbonWallet",
-        },
-        {
-          title: "Server",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/Wallet6/wallet6-server",
-        },
-      ],
-    },
-    {
-      title: "ETH Waterloo",
-      dates: "October 13th - 15th, 2017",
-      location: "Waterloo, Ontario",
-      description:
-        "Developed a blockchain application for doctors and pharmacists to perform trustless transactions and prevent overdosage in patients.",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/eth-waterloo.png",
-      links: [
-        {
-          title: "Organization",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/ethdocnet",
-        },
-      ],
-    },
-    {
-      title: "Hack The North",
-      dates: "September 15th - 17th, 2017",
-      location: "Waterloo, Ontario",
-      description:
-        "Developed a virtual reality application allowing users to see themselves in third person.",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/hack-the-north.png",
-      mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2017/white.svg",
-      links: [
-        {
-          title: "Streamer Source",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/justinmichaud/htn2017",
-        },
-        {
-          title: "Client Source",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/dillionverma/RTSPClient",
-        },
-      ],
-    },
-    {
-      title: "Hack The 6ix",
-      dates: "August 26th - 27th, 2017",
-      location: "Toronto, Ontario",
-      description:
-        "Developed an open platform for people shipping items to same place to combine shipping costs and save money.",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/hack-the-6ix.jpg",
-      mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2017/white.svg",
-      links: [
-        {
-          title: "Source",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/ShareShip/ShareShip",
-        },
-        {
-          title: "Site",
-          icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://share-ship.herokuapp.com/",
-        },
-      ],
-    },
-    {
-      title: "Stupid Hack Toronto",
-      dates: "July 23rd, 2017",
-      location: "Toronto, Ontario",
-      description:
-        "Developed a chrome extension which tracks which facebook profiles you have visited and immediately texts your girlfriend if you visited another girls page.",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/stupid-hackathon.png",
-      links: [
-        {
-          title: "Source",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/nsagirlfriend/nsagirlfriend",
-        },
-      ],
-    },
-    {
-      title: "Global AI Hackathon - Toronto",
-      dates: "June 23rd - 25th, 2017",
-      location: "Toronto, Ontario",
-      description:
-        "Developed a python library which can be imported to any python game and change difficulty of the game based on real time emotion of player. Uses OpenCV and webcam for facial recognition, and a custom Machine Learning Model trained on a [Kaggle Emotion Dataset](https://www.kaggle.com/c/challenges-in-representation-learning-facial-expression-recognition-challenge/leaderboard) using [Tensorflow](https://www.tensorflow.org/Tensorflow) and [Keras](https://keras.io/). This project recieved 1st place prize at the Global AI Hackathon - Toronto and was also invited to demo at [NextAI Canada](https://www.nextcanada.com/next-ai).",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/global-ai-hackathon.jpg",
-      win: "1st Place Winner",
-      links: [
-        {
-          title: "Article",
-          icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://syncedreview.com/2017/06/26/global-ai-hackathon-in-toronto/",
-        },
-        {
-          title: "Source",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/TinySamosas/",
-        },
-      ],
-    },
-    {
-      title: "McGill AI for Social Innovation Hackathon",
-      dates: "June 17th - 18th, 2017",
-      location: "Montreal, Quebec",
-      description:
-        "Developed realtime facial microexpression analyzer using AI",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/ai-for-social-good.jpg",
-      links: [],
-    },
-    {
-      title: "Open Source Circular Economy Days Hackathon",
-      dates: "June 10th, 2017",
-      location: "Toronto, Ontario",
-      description:
-        "Developed a custom admin interface for food waste startup <a href='http://genecis.co/'>Genecis</a> to manage their data and provide analytics.",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/open-source-circular-economy-days.jpg",
-      win: "1st Place Winner",
-      links: [
-        {
-          title: "Source",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/dillionverma/genecis",
-        },
-      ],
-    },
-    {
-      title: "Make School's Student App Competition 2017",
-      dates: "May 19th - 21st, 2017",
-      location: "International",
-      description: "Improved PocketDoc and submitted to online competition",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/make-school-hackathon.png",
-      win: "Top 10 Finalist | Honourable Mention",
-      links: [
-        {
-          title: "Medium Article",
-          icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://medium.com/make-school/the-winners-of-make-schools-student-app-competition-2017-a6b0e72f190a",
-        },
-        {
-          title: "Devpost",
-          icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://devpost.com/software/pocketdoc-react-native",
-        },
-        {
-          title: "Source",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/dillionverma/pocketdoc-react-native",
-        },
-      ],
-    },
-    {
-      title: "HackMining",
-      dates: "May 12th - 14th, 2017",
-      location: "Toronto, Ontario",
-      description: "Developed neural network to optimize a mining process",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/hack-mining.png",
-      links: [],
-    },
-    {
-      title: "Waterloo Equithon",
-      dates: "May 5th - 7th, 2017",
-      location: "Waterloo, Ontario",
-      description:
-        "Developed Pocketdoc, an app in which you take a picture of a physical wound, and the app returns common solutions or cures to the injuries or diseases.",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/waterloo-equithon.png",
-      links: [
-        {
-          title: "Devpost",
-          icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://devpost.com/software/pocketdoc-react-native",
-        },
-        {
-          title: "Source",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/dillionverma/pocketdoc-react-native",
-        },
-      ],
-    },
-    {
-      title: "SpaceApps Waterloo",
-      dates: "April 28th - 30th, 2017",
-      location: "Waterloo, Ontario",
-      description:
-        "Developed Earthwatch, a web application which allows users in a plane to virtually see important points of interest about the world below them. They can even choose to fly away from their route and then fly back if they choose. Special thanks to CesiumJS for providing open source world and plane models.",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/space-apps.png",
-      links: [
-        {
-          title: "Source",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/dillionverma/earthwatch",
-        },
-      ],
-    },
-    {
-      title: "MHacks 9",
-      dates: "March 24th - 26th, 2017",
-      location: "Ann Arbor, Michigan",
-      description:
-        "Developed Super Graphic Air Traffic, a VR website made to introduce people to the world of air traffic controlling. This project was built completely using THREE.js as well as a node backend server.",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/mhacks-9.png",
-      mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2017/white.svg",
-      links: [
-        {
-          title: "Source",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/dillionverma/threejs-planes",
-        },
-      ],
-    },
-    {
-      title: "StartHacks I",
-      dates: "March 4th - 5th, 2017",
-      location: "Waterloo, Ontario",
-      description:
-        "Developed at StartHacks 2017, Recipic is a mobile app which allows you to take pictures of ingredients around your house, and it will recognize those ingredients using ClarifAI image recognition API and return possible recipes to make. Recipic recieved 1st place at the hackathon for best pitch and hack.",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/starthacks.png",
-      win: "1st Place Winner",
-      mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2017/white.svg",
-      links: [
-        {
-          title: "Source (Mobile)",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/mattBlackDesign/recipic-ionic",
-        },
-        {
-          title: "Source (Server)",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/mattBlackDesign/recipic-rails",
-        },
-      ],
-    },
-    {
-      title: "QHacks II",
-      dates: "February 3rd - 5th, 2017",
-      location: "Kingston, Ontario",
-      description:
-        "Developed a mobile game which enables city-wide manhunt with random lobbies",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/qhacks.png",
-      mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2017/white.svg",
-      links: [
-        {
-          title: "Source (Mobile)",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/dillionverma/human-huntr-react-native",
-        },
-        {
-          title: "Source (API)",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/mattBlackDesign/human-huntr-rails",
-        },
-      ],
-    },
-    {
-      title: "Terrible Hacks V",
-      dates: "November 26th, 2016",
-      location: "Waterloo, Ontario",
-      description:
-        "Developed a mock of Windows 11 with interesting notifications and functionality",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/terrible-hacks-v.png",
-      links: [
-        {
-          title: "Source",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/justinmichaud/TerribleHacks2016-Windows11",
-        },
-      ],
-    },
-    {
-      title: "Portal Hackathon",
-      dates: "October 29, 2016",
-      location: "Kingston, Ontario",
-      description:
-        "Developed an internal widget for uploading assignments using Waterloo's portal app",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/portal-hackathon.png",
-      links: [
-        {
-          title: "Source",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/UWPortalSDK/crowmark",
-        },
-      ],
     },
   ],
   testimonials: [
