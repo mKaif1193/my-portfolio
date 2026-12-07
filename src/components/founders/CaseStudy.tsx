@@ -4,10 +4,13 @@ import { FadeIn } from "@/components/site/FadeIn";
 
 export function CaseStudy() {
   const cs = DATA.caseStudy;
-  const columns = [
+  // Plain string types, so filled-in values type-check as well as empty ones.
+  const quote: string = cs.quote;
+  const quoteAuthor: string = cs.quoteAuthor;
+  const columns: { label: string; text: string; number?: string }[] = [
     { label: "The problem", text: cs.problem },
     { label: "What I built", text: cs.built },
-    { label: "The result", text: cs.result },
+    { label: "The result", text: cs.result, number: cs.resultNumber },
   ];
 
   return (
@@ -38,19 +41,26 @@ export function CaseStudy() {
                   <p className="mt-3 text-base leading-[1.65] text-night-text">
                     {col.text}
                   </p>
+                  {col.number ? (
+                    <p className="mt-3 font-grotesk text-lg font-semibold text-night-amber">
+                      {col.number}
+                    </p>
+                  ) : null}
                 </div>
               ))}
             </div>
 
-            {/* Hidden until a real quote from the owner exists. */}
-            {cs.showQuote ? (
+            {/* Hidden until a real quote from the owner is added. */}
+            {quote ? (
               <figure className="mt-10 flex flex-col gap-3 border-t border-night-border pt-8 sm:flex-row sm:items-center sm:justify-between">
                 <blockquote className="text-lg italic text-night-text">
-                  {cs.quote}
+                  {quote}
                 </blockquote>
-                <figcaption className="text-sm text-night-text-muted">
-                  {cs.quoteAuthor}
-                </figcaption>
+                {quoteAuthor ? (
+                  <figcaption className="text-sm text-night-text-muted">
+                    {quoteAuthor}
+                  </figcaption>
+                ) : null}
               </figure>
             ) : null}
           </article>

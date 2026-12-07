@@ -157,11 +157,14 @@ export const DATA = {
     built:
       "With one teammate, I built a 14-module system. Guests book a room or the whole house for 2 to 7 days and pay by card through SafePay, or by Easypaisa and JazzCash with proof upload and admin approval. Guests, admins and the owner each get their own dashboard.",
     result:
-      "The finished system was handed over to the owner, with bookings, payments and approvals in one place instead of chats and sheets. [ADD ONE NUMBER: bookings per month or hours saved]",
-    // Keep showQuote false until a real quote from the owner exists.
-    showQuote: false,
-    quote: "[CLIENT QUOTE]",
-    quoteAuthor: "[Owner name], Rockingham Guest House",
+      "Bookings, payments and approvals in one system instead of chats and sheets. Handed over to the owner.",
+    // One real number, shown in amber under the result when filled.
+    // Example: "40 bookings a month now go through the system."
+    resultNumber: "",
+    // The quote row shows only when quote is filled. Use a real quote only.
+    quote: "",
+    // Example: "Owner name, Rockingham Guest House"
+    quoteAuthor: "",
   },
   skills: {
     languages: ["JavaScript", "TypeScript", "Python", "SQL"],
