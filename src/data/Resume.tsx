@@ -27,6 +27,11 @@ export const DATA = {
 
   // Page A: hiring page (/)
   home: {
+    seo: {
+      title: "Muhammad Kaif, Full Stack and AI Engineer",
+      description:
+        "Full stack engineer in Next.js, Node.js and PostgreSQL, with Python for AI. Open to remote roles. UTC+5.",
+    },
     nav: [
       { href: "#work", label: "Work" },
       { href: "#experience", label: "Experience" },
@@ -69,6 +74,11 @@ export const DATA = {
 
   // Page B: founder page (/work-with-me)
   founders: {
+    seo: {
+      title: "Work with Muhammad Kaif",
+      description:
+        "I build web apps for founders: customer portals, booking and payments, and internal tools with AI.",
+    },
     nav: [
       { href: "#services", label: "What I build" },
       { href: "#case", label: "Case study" },
