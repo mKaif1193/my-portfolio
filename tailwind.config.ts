@@ -30,7 +30,45 @@ const config = {
       boxShadow: {
         input: `0px 2px 3px -1px rgba(0,0,0,0.1), 0px 1px 0px 0px rgba(25,28,33,0.02), 0px 0px 0px 1px rgba(25,28,33,0.08)`,
       },
+      fontFamily: {
+        sans: ["var(--font-inter)", "system-ui", "sans-serif"],
+        tight: ["var(--font-inter-tight)", "var(--font-inter)", "sans-serif"],
+        grotesk: ["var(--font-space-grotesk)", "var(--font-inter)", "sans-serif"],
+        mono: ["var(--font-jetbrains-mono)", "ui-monospace", "monospace"],
+      },
+      maxWidth: {
+        paper: "1120px",
+        night: "1160px",
+      },
       colors: {
+        // Page A: light hiring page (DESIGN.md section 1)
+        paper: {
+          bg: "#FAFAF7",
+          surface: "#FFFFFF",
+          "muted-surface": "#F1F1EE",
+          border: "#E7E5E0",
+          "border-strong": "#D4D4D0",
+          ink: "#111111",
+          text: "#18181B",
+          "text-muted": "#52525B",
+          "text-faint": "#71717A",
+          accent: "#1E40AF",
+          success: "#16A34A",
+        },
+        // Page B: dark founder page (DESIGN.md section 1)
+        night: {
+          bg: "#0C0D0F",
+          surface: "#141518",
+          "surface-2": "#17181B",
+          border: "#27272A",
+          divider: "#1F2023",
+          text: "#ECEAE5",
+          "text-muted": "#A1A1AA",
+          "text-faint": "#71717A",
+          amber: "#F2B544",
+          "amber-surface": "#1C1A14",
+          "on-amber": "#0C0D0F",
+        },
         black: {
           "100": "#000319",
           "200": "rgba(17, 25, 40, 0.75)",
