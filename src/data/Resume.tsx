@@ -1,8 +1,4 @@
-import {
-  CalendarDays,
-  LayoutDashboard,
-  Sparkles,
-} from "lucide-react";
+import { CalendarDays, LayoutDashboard, Sparkles } from "lucide-react";
 
 export const DATA = {
   name: "Muhammad Kaif",
@@ -84,8 +80,12 @@ export const DATA = {
     intro:
       "I design and ship web apps for founders: customer portals, booking and payment systems, and internal tools with AI built in. One engineer, from first call to launch.",
     trustLine: "Based in Islamabad, UTC+5. Works your morning hours.",
+    // First screen of theeaz.com, shown uncropped in the hero frame.
+    // imageWidth and imageHeight must be the file's real pixel size.
     heroShot: {
-      image: "/THE EAZ LLC.png",
+      image: "/eaz-hero.png",
+      imageWidth: 1440,
+      imageHeight: 900,
       domain: "theeaz.com",
       caption: "Live client platform · built end to end",
     },
@@ -301,7 +301,7 @@ export const DATA = {
       location: "Remote",
       title: "Full Stack Developer",
       logoUrl: "/developershub_corporation_logo.jpg",
-      role: "Full Stack Developer Intern",
+      role: "Full Stack Developer",
       companyShort: "DevelopersHub",
       period: "Nov 2024 to Jan 2025",
       summary:
@@ -456,7 +456,8 @@ export const DATA = {
       title: "E-Store",
       featured: false,
       eyebrow: "MERN · DevelopersHub · 2025",
-      summary: "A store with cart, Stripe checkout, order tracking and an admin panel.",
+      summary:
+        "A store with cart, Stripe checkout, order tracking and an admin panel.",
       problem: "",
       bullets: [],
       liveUrl: "https://estore-mkaif.vercel.app/",

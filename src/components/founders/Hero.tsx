@@ -11,18 +11,20 @@ export function Hero() {
     <section aria-labelledby="hero-title" className="pb-20 pt-10 sm:pt-16">
       <Container
         theme="night"
-        className="grid items-center gap-12 xl:grid-cols-[auto_minmax(0,1fr)] xl:gap-14"
+        className="grid items-center gap-12 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)]"
       >
-        <div>
+        {/* Container query on the text column: the H1 size follows this
+            column's width (cqi), so both lines fit beside the frame. */}
+        <div className="min-w-0 lg:[container-type:inline-size]">
           <p className="font-mono text-xs font-medium uppercase tracking-[0.08em] text-night-amber">
             {eyebrow}
           </p>
           <h1
             id="hero-title"
-            className="mt-5 font-grotesk text-[40px] font-bold leading-[1.04] tracking-[-0.03em] text-night-text sm:text-[64px]"
+            className="mt-5 font-grotesk text-[40px] font-bold leading-[1.04] tracking-[-0.03em] text-night-text sm:text-[56px] lg:text-[clamp(36px,8.6cqi,64px)]"
           >
             {headline.map((line) => (
-              <span key={line} className="block xl:whitespace-nowrap">
+              <span key={line} className="block lg:whitespace-nowrap">
                 {line}
               </span>
             ))}
@@ -52,7 +54,7 @@ export function Hero() {
           </div>
         </div>
 
-        <figure className="w-full max-w-[560px]">
+        <figure className="w-full min-w-0">
           <div className="overflow-hidden rounded-2xl border border-night-border bg-night-surface-2">
             <div className="flex h-10 items-center gap-2 border-b border-night-border px-4">
               <span aria-hidden="true" className="size-2.5 rounded-full bg-night-text-faint" />
@@ -62,14 +64,16 @@ export function Hero() {
                 {heroShot.domain}
               </span>
             </div>
+            {/* Real pixel size, no object-fit, so the frame matches the
+                image's aspect ratio and nothing is cropped. */}
             <Image
               src={heroShot.image}
               alt={`Screenshot of the live ${heroShot.domain} platform`}
-              width={1831}
-              height={730}
+              width={heroShot.imageWidth}
+              height={heroShot.imageHeight}
               priority
-              sizes="(min-width: 640px) 560px, 100vw"
-              className="h-auto w-full object-cover object-left-top sm:h-[300px]"
+              sizes="(min-width: 1024px) 45vw, 100vw"
+              className="block h-auto w-full"
             />
           </div>
           <figcaption className="mt-3 font-mono text-xs text-night-text-muted">
