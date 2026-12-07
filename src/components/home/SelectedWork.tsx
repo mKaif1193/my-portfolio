@@ -169,7 +169,7 @@ export function SelectedWork() {
         <SectionHeading
           id="work-title"
           eyebrow="Selected work"
-          title="Projects people actually use"
+          title="Work I've built for clients and teams"
         />
 
         <div>

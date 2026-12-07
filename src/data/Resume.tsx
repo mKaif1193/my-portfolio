@@ -33,7 +33,7 @@ export const DATA = {
       { href: "#contact", label: "Contact" },
     ],
     badge: "Open to remote full stack and AI roles",
-    headline: "I build full stack products that real businesses run on.",
+    headline: "I build full stack products, from first screen to launch.",
     intro:
       "Full stack engineer working in Next.js, Node.js and PostgreSQL, with Python for AI tools. My client work includes a live US LLC formation platform and a hotel system handed over to a guesthouse in Nathia Gali.",
     facts: [
@@ -43,8 +43,8 @@ export const DATA = {
       { label: "Degree", value: "BS Computer Science" },
     ],
     stats: [
-      { value: "2", label: "paid client platforms shipped" },
-      { value: "14 modules", label: "hotel system handed to its owner" },
+      { value: "2", label: "paid client platforms delivered" },
+      { value: "14 modules", label: "hotel system handed over to the client" },
       { value: "3 roles", label: "dashboards on the EAZ platform" },
       { value: "AI intern", label: "image search and resume scoring at PIEAS" },
     ],
@@ -104,7 +104,7 @@ export const DATA = {
       {
         icon: CalendarDays,
         title: "Booking and payments",
-        text: "Bookings, card payments with verified webhooks, and local wallets like Easypaisa and JazzCash.",
+        text: "Bookings, card payments with verified webhooks, and Easypaisa or JazzCash payments with proof upload and admin approval.",
       },
       {
         icon: Sparkles,
@@ -151,15 +151,15 @@ export const DATA = {
   caseStudy: {
     client: "Rockingham Guest House",
     title:
-      "A guesthouse moved from WhatsApp and Google Sheets to its own booking system",
+      "A 14-module booking system for a guesthouse that ran on WhatsApp and Google Sheets",
     problem:
-      "Rockingham Guest House in Nathia Gali ran its bookings through phone calls, WhatsApp and Google Sheets.",
+      "Before this project, Rockingham Guest House in Nathia Gali took bookings through phone calls, WhatsApp and Google Sheets.",
     built:
-      "With one teammate, I built a 14-module system. Guests book a room or the whole house for 2 to 7 days and pay by card through SafePay, or by Easypaisa and JazzCash with proof upload and admin approval. Guests, admins and the owner each get their own dashboard.",
-    result:
-      "Bookings, payments and approvals in one system instead of chats and sheets. Handed over to the owner.",
-    // One real number, shown in amber under the result when filled.
-    // Example: "40 bookings a month now go through the system."
+      "With one teammate, I built a 14-module system. It lets guests book a room or the whole house for 2 to 7 days and pay by card through SafePay, or by Easypaisa and JazzCash with proof upload and admin approval. It has separate dashboards for guests, admins and the owner.",
+    result: "Built, tested and handed over to the client.",
+    // One true number, shown in amber under the result when filled.
+    // Rockingham is not live, so leave this empty unless the number does
+    // not depend on the system being in use.
     resultNumber: "",
     // The quote row shows only when quote is filled. Use a real quote only.
     quote: "",
@@ -376,7 +376,7 @@ export const DATA = {
       summary:
         "A 14-module hotel management system for a guesthouse in Nathia Gali, built with one teammate and handed over to the owner.",
       problem:
-        "The guesthouse ran its bookings through phone calls, WhatsApp and Google Sheets.",
+        "Before this project, the guesthouse took bookings through phone calls, WhatsApp and Google Sheets.",
       bullets: [
         "SafePay card payments with verified webhooks",
         "A booking and its payment save together or not at all",
