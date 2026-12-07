@@ -1,11 +1,8 @@
 import type { Metadata } from "next";
 import { Inter, Inter_Tight, JetBrains_Mono, Space_Grotesk } from "next/font/google";
 import "./globals.css";
-import { ThemeProvider } from "./provider";
 import { DATA } from "@/data/Resume";
 import { cn } from "@/lib/utils";
-import Navbar from "@/components/Navbar";
-import { TooltipProvider } from "@/components/ui/tooltip";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -77,24 +74,14 @@ export default function RootLayout({
     <html lang="en">
       <body
         className={cn(
-          "min-h-screen bg-background antialiased",
+          "min-h-screen antialiased",
           inter.variable,
           interTight.variable,
           spaceGrotesk.variable,
           jetbrainsMono.variable
         )}
       >
-        <ThemeProvider
-          attribute="class"
-          defaultTheme="dark"
-          enableSystem
-          disableTransitionOnChange
-        >
-          <TooltipProvider delayDuration={0}>
-            <Navbar />
-            {children}
-          </TooltipProvider>
-        </ThemeProvider>
+        {children}
       </body>
     </html>
   );
