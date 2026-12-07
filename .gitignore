@@ -15,6 +15,9 @@
 /.next/
 /out/
 
+CLAUDE.md
+DESIGN.md
+
 # production
 /build
 
