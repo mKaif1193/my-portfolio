@@ -208,8 +208,7 @@ export const DATA = {
   contact: {
     email: "muhammadkaif1193@gmail.com",
     tel: "+923255422544",
-    // Calendly link for the founder page. Empty means buttons point to #book.
-    calendly: "",
+    calendly: "https://calendly.com/muhammadkaif1193/20-min-intro-call",
     social: {
       GitHub: {
         name: "GitHub",
