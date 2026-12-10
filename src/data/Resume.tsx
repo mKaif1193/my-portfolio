@@ -15,7 +15,7 @@ export const DATA = {
   resumeUrl:
     "https://drive.google.com/file/d/1Myu-XVCfjY909vk3o69Wiz2IwGow_ouf/view?usp=sharing",
 
-  // Page A: hiring page (/)
+  // Hiring page (/)
   home: {
     seo: {
       title: "Muhammad Kaif, Full Stack and AI Engineer",
@@ -62,7 +62,7 @@ export const DATA = {
     },
   },
 
-  // Page B: founder page (/work-with-me)
+  // founder page (/work-with-me)
   founders: {
     seo: {
       title: "Work with Muhammad Kaif",
