@@ -244,7 +244,7 @@ export const DATA = {
   work: [
     {
       company: "Freelance",
-      href: "https://mkaif.vercel.app/",
+      href: "https://mkaif.vercel.app",
       badges: [],
       location: "Remote",
       title: "Freelance Software Engineer",
@@ -260,14 +260,14 @@ export const DATA = {
         "I build full stack websites for clients. For EAZ LLC Formation, a company that sets up US LLCs, I built the whole platform with Next.js, Express, Prisma, Supabase and Resend: customers pick a state, see its filing fee, order, and track everything from their own dashboard. I also built a booking website for another client with Next.js, Node.js, Tailwind CSS and Supabase, so they can manage bookings online.",
     },
     {
-      company: "Eco-Savvy Services (Private) Ltd",
+      company: "Eco-Savvy",
       href: "",
       badges: [],
       location: "Islamabad, Pakistan",
       title: "Full Stack Engineer",
       logoUrl: "/eco-savvy-logo.jpg",
       role: "Full Stack Engineer",
-      companyShort: "Eco-Savvy Services",
+      companyShort: "Eco-Savvy",
       period: "Sep 2025 to Jul 2026",
       summary:
         "Built a 14-module hotel management system with one teammate and handed it over to a guesthouse in Nathia Gali.",
@@ -314,7 +314,7 @@ export const DATA = {
   education: [
     {
       school:
-        "Federal Urdu University of Arts, Science and Technology (FUUAST), Islamabad",
+        "Federal Urdu University of Arts, Sciences and Technology (FUUAST), Islamabad",
       href: "https://fuuastisb.edu.pk/",
       degree: "Bachelor's in Computer Science (BSCS)",
       logoUrl: "/federal-urdu-university-round-lo.png",
@@ -322,7 +322,7 @@ export const DATA = {
       end: "2026",
     },
     {
-      school: "Chanab School and College, Islamabad",
+      school: "Pearl Chanab School and College, Islamabad",
       href: "",
       degree: "Intermediate in Computer Science (ICS)",
       logoUrl: "",
