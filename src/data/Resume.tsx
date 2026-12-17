@@ -153,13 +153,8 @@ export const DATA = {
     built:
       "With one teammate, I built a 14-module system. It lets guests book a room or the whole house for 2 to 7 days and pay by card through SafePay, or by Easypaisa and JazzCash with proof upload and admin approval. It has separate dashboards for guests, admins and the owner.",
     result: "Built, tested and handed over to the client.",
-    // One true number, shown in amber under the result when filled.
-    // Rockingham is not live, so leave this empty unless the number does
-    // not depend on the system being in use.
     resultNumber: "",
-    // The quote row shows only when quote is filled. Use a real quote only.
     quote: "",
-    // Example: "Owner name, Rockingham Guest House"
     quoteAuthor: "",
   },
   skills: {
