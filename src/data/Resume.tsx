@@ -80,8 +80,6 @@ export const DATA = {
     intro:
       "I design and ship web apps for founders: customer portals, booking and payment systems, and internal tools with AI built in. One engineer, from first call to launch.",
     trustLine: "Based in Islamabad, UTC+5. Works your morning hours.",
-    // First screen of theeaz.com, shown uncropped in the hero frame.
-    // imageWidth and imageHeight must be the file's real pixel size.
     heroShot: {
       image: "/eaz-hero.png",
       imageWidth: 1440,
@@ -89,7 +87,6 @@ export const DATA = {
       domain: "theeaz.com",
       caption: "Live client platform · built end to end",
     },
-    // Client names for the "Built for" strip. Add a new client to the end.
     builtFor: [
       "EAZ LLC Formation",
       "Rockingham Guest House",
@@ -140,7 +137,6 @@ export const DATA = {
     },
   },
 
-  // Prices stay empty until Kaif sets them. Empty shows "Ask for a quote".
   pricing: { fixed: "", monthly: "", hourly: "" },
   pricingPlans: [
     { key: "fixed", title: "Fixed scope build", highlighted: false },
